@@ -1,0 +1,164 @@
+/* ============================================================
+   Finch Design System — Tokens
+   Single source of truth for Finch color, type, spacing, and UI tokens.
+   ============================================================ */
+
+:root {
+  /* ---- Canonical neutral scale ---- */
+  --neutral-0: #FFFFFF;
+  --neutral-50: #F7F8FA;
+  --neutral-100: #EEF0F4;
+  --neutral-200: #E2E5EB;
+  --neutral-300: #CAD0DA;
+  --neutral-400: #9AA3B2;
+  --neutral-500: #6B7484;
+  --neutral-600: #4B5260;
+  --neutral-700: #353B47;
+  --neutral-800: #23272F;
+  --neutral-900: #15181D;
+  --neutral-950: #0C0E12;
+
+  /* ---- Brand ---- */
+  --primary: #5B5BD6;
+  --primary-hover: #6E6EE0;
+  --primary-active: #4A4AC4;
+  --primary-surface: #EEEEFB;
+
+  /* Compatibility aliases for existing Finch components */
+  --brand-purple: var(--primary);
+  --brand-purple-bright: var(--primary-hover);
+  --brand-blue: var(--info);
+  --brand-glow: color-mix(in srgb, var(--primary) 35%, transparent);
+
+  /* ---- Surfaces and borders ---- */
+  --bg: var(--neutral-50);
+  --bg-subtle: var(--neutral-100);
+  --surface: var(--neutral-0);
+  --surface-2: var(--neutral-50);
+  --surface-3: var(--neutral-100);
+  --elevated: var(--neutral-0);
+  --border: var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --border-focus: color-mix(in srgb, var(--primary) 60%, transparent);
+
+  /* ---- Text ---- */
+  --text: var(--neutral-800);
+  --text-h: var(--neutral-900);
+  --text-muted: var(--neutral-500);
+  --text-subtle: var(--neutral-400);
+  --text-on-primary: var(--neutral-0);
+
+  /* ---- Semantic ---- */
+  --success: #2E9E5B;
+  --warning: #E0A106;
+  --error: #D64545;
+  --info: #2D8FD5;
+  --primary-soft: var(--primary-surface);
+  --primary-soft-border: color-mix(in srgb, var(--primary) 28%, transparent);
+  --secondary: var(--info);
+  --secondary-soft: color-mix(in srgb, var(--info) 12%, transparent);
+  --success-soft: color-mix(in srgb, var(--success) 12%, transparent);
+  --warning-soft: color-mix(in srgb, var(--warning) 12%, transparent);
+  --error-soft: color-mix(in srgb, var(--error) 12%, transparent);
+  --info-soft: color-mix(in srgb, var(--info) 12%, transparent);
+
+  /* ---- Typography ---- */
+  --font-sans: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  /* Display */
+  --fs-display: clamp(2.75rem, 5.2vw, 4.75rem);
+  --lh-display: 1.04;
+  --ls-display: -0.028em;
+  --fw-display: 600;
+
+  /* H1 */
+  --fs-h1: clamp(2.25rem, 4vw, 3.5rem);
+  --lh-h1: 1.08;
+  --ls-h1: -0.024em;
+  --fw-h1: 600;
+
+  /* H2 */
+  --fs-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --lh-h2: 1.12;
+  --ls-h2: -0.02em;
+  --fw-h2: 600;
+
+  /* H3 */
+  --fs-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --lh-h3: 1.2;
+  --ls-h3: -0.016em;
+  --fw-h3: 600;
+
+  /* Body large */
+  --fs-body-lg: 1.125rem;
+  --lh-body-lg: 1.6;
+
+  /* Body */
+  --fs-body: 1rem;
+  --lh-body: 1.6;
+
+  /* Small */
+  --fs-sm: 0.875rem;
+  --lh-sm: 1.5;
+
+  /* Metadata / caption */
+  --fs-xs: 0.75rem;
+  --lh-xs: 1.4;
+  --ls-xs: 0.02em;
+
+  /* Button */
+  --fs-btn: 0.9375rem;
+  --lh-btn: 1;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --sp-0: 0;
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+  --sp-40: 160px;
+
+  /* ---- Layout ---- */
+  --container: 1200px;
+  --container-wide: 1320px;
+  --container-narrow: 880px;
+  --nav-height: 68px;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---- Shadows ---- */
+  --shadow-sm: 0 1px 2px rgba(12, 14, 18, 0.12);
+  --shadow: 0 8px 24px -8px rgba(12, 14, 18, 0.18);
+  --shadow-md: 0 16px 40px -12px rgba(12, 14, 18, 0.22);
+  --shadow-lg: 0 32px 80px -20px rgba(12, 14, 18, 0.28);
+  --shadow-glow: 0 0 0 1px var(--border), 0 24px 60px -20px var(--brand-glow);
+  --ring: 0 0 0 3px color-mix(in srgb, var(--primary) 35%, transparent);
+
+  /* ---- Transitions ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.16s;
+  --dur: 0.28s;
+  --dur-slow: 0.5s;
+
+  /* ---- Gradients (used sparingly) ---- */
+  --grad-brand: linear-gradient(135deg, var(--primary) 0%, var(--primary-active) 100%);
+  --grad-brand-soft: linear-gradient(135deg, color-mix(in srgb, var(--primary) 14%, transparent) 0%, color-mix(in srgb, var(--info) 8%, transparent) 100%);
+  --grad-text: linear-gradient(120deg, var(--neutral-900) 0%, var(--primary) 70%, var(--primary-hover) 100%);
+  --grad-mesh: radial-gradient(60% 80% at 20% 0%, color-mix(in srgb, var(--primary) 18%, transparent) 0%, transparent 60%),
+               radial-gradient(50% 70% at 90% 10%, color-mix(in srgb, var(--info) 12%, transparent) 0%, transparent 55%);
+}
