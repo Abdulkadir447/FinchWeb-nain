@@ -1,22 +1,32 @@
 /** @type {import('tailwindcss').Config} */
+
+// Canonical Finch neutral scale — single source of truth lives in
+// src/styles/tokens.css (--neutral-*). `ink`, `neutral`, and `surface`
+// are aliases of that scale so both existing `ink-*` utilities and the
+// token-system names resolve to the same colors.
+const neutral = {
+  0: '#FFFFFF',
+  50: '#F7F8FA',
+  100: '#EEF0F4',
+  200: '#E2E5EB',
+  300: '#CAD0DA',
+  400: '#9AA3B2',
+  500: '#6B7484',
+  600: '#4B5260',
+  700: '#353B47',
+  800: '#23272F',
+  900: '#15181D',
+  950: '#0C0E12',
+}
+
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
       colors: {
-        ink: {
-          50: '#f5f6f7',
-          100: '#e7eaec',
-          200: '#cfd4d9',
-          300: '#aab2bb',
-          400: '#7c8794',
-          500: '#5b6673',
-          600: '#46505c',
-          700: '#383f49',
-          800: '#262b32',
-          900: '#171a1f',
-          950: '#0c0e12',
-        },
+        ink: neutral,
+        neutral,
+        surface: neutral,
         // Finch Indigo / Purple brand scale — canonical per src/styles/tokens.css
         brand: {
           50: '#eef0fd',
@@ -43,6 +53,11 @@ export default {
           800: '#72390e',
           900: '#5e300f',
         },
+        // Finch semantic colors — canonical per src/styles/tokens.css
+        success: '#2E9E5B',
+        warning: '#E0A106',
+        error: '#D64545',
+        info: '#2D8FD5',
       },
       fontFamily: {
         sans: ['"Inter Variable"', 'Inter', 'system-ui', 'sans-serif'],
